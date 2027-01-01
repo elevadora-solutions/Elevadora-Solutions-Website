@@ -496,7 +496,7 @@ export default function Navbar({
           >
             <div className="nav-pill-list" ref={listRef}>
               <span className="nav-pill-indicator" ref={indicatorRef} aria-hidden="true" />
-              {NAV_ITEMS.slice(0, -1).map((item, index) => {
+              {NAV_ITEMS.map((item, index) => {
                 const isActive = location.pathname === item.to
                 return (
                   <Link
@@ -521,15 +521,6 @@ export default function Navbar({
         </nav>
 
         <div className="site-header-actions">
-          <Link
-            to="/contact"
-            className={`nav-secondary${location.pathname === '/contact' ? ' is-active' : ''}`}
-            aria-current={location.pathname === '/contact' ? 'page' : undefined}
-            tabIndex={introActive || !navRevealed ? -1 : undefined}
-            aria-hidden={introActive || !navRevealed}
-          >
-            Contact
-          </Link>
           <Link
             to="/contact"
             ref={ctaRef}

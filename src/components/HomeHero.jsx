@@ -3,11 +3,6 @@ import { Link } from 'react-router-dom'
 import gsap from 'gsap'
 import { MOTION_EASE, prefersReducedMotion } from '../lib/motion.js'
 import { sampleTextParticles, waitForAscentFonts } from '../lib/textParticleSampler.js'
-import webArtwork from '../assets/services/web-development.jpg'
-import mobileArtwork from '../assets/services/mobile-apps.jpg'
-import designArtwork from '../assets/services/ui-ux-design.jpg'
-import brandArtwork from '../assets/services/brand-systems.jpg'
-import voyageArtwork from '../assets/projects/atelier-voyage.jpeg'
 
 const FAILSAFE_REVEAL_MS = 6500
 const LEAVE_VISIBLE_THRESHOLD = 0.3 // >= 70% out of view
@@ -17,7 +12,6 @@ const OBSERVER_THRESHOLDS = Array.from({ length: 21 }, (_, i) => i / 20)
 const HEADLINE_WORDS = ['Build', "what's", 'next']
 const ASCENT_TEXT_FULL = 'ELEVADORA SOLUTIONS'
 const ASCENT_TEXT_LINES = ['ELEVADORA', 'SOLUTIONS']
-const HERO_ARTWORK = [webArtwork, mobileArtwork, designArtwork, brandArtwork, voyageArtwork]
 
 function getVisibleRatio(element) {
   if (!element || typeof window === 'undefined') return 1
@@ -83,10 +77,6 @@ export default function HomeHero({
   const lastLayoutKeyRef = useRef('')
 
   const [failsafeRevealed, setFailsafeRevealed] = useState(false)
-  const [artworkIndex, setArtworkIndex] = useState(0)
-  const moveArtwork = (direction) => {
-    setArtworkIndex((current) => (current + direction + HERO_ARTWORK.length) % HERO_ARTWORK.length)
-  }
 
   // Allow animation to start only once the preloader has fully finished (or failsafe trips).
   const canStart = preloaderDone || failsafeRevealed
@@ -621,21 +611,6 @@ export default function HomeHero({
       ref={heroRef}
       aria-label="Elevadora Solutions"
     >
-      <div className="hero-artwork" aria-hidden="true">
-        {HERO_ARTWORK.map((src, index) => {
-          const offset = ((index - artworkIndex + HERO_ARTWORK.length + 2) % HERO_ARTWORK.length) - 2
-          return (
-            <div className={`hero-artwork-card hero-artwork-card-${offset + 2}`} key={src}>
-              <img src={src} alt="" draggable="false" />
-            </div>
-          )
-        })}
-      </div>
-      <div className="hero-artwork-backdrop" aria-hidden="true">
-        {HERO_ARTWORK.map((src, index) => (
-          <img key={src} src={src} alt="" className={index === artworkIndex ? 'is-current' : ''} />
-        ))}
-      </div>
       <div className="hero-scrim" ref={scrimRef} aria-hidden="true" />
 
       {/* Quiet, refined architectural hairlines aligned with navbar outer margins */}
@@ -753,19 +728,6 @@ export default function HomeHero({
             <span />
           </span>
         </button>
-        <div className="hero-pagination" aria-label="Hero artwork pages">
-          <button type="button" onClick={() => moveArtwork(-1)} aria-label="Previous artwork">
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m10 3-5 5 5 5" /></svg>
-          </button>
-          <span aria-live="polite" aria-atomic="true">
-            <strong>{String(artworkIndex + 1).padStart(2, '0')}</strong>
-            <span className="hero-pagination-divider"> / </span>
-            {String(HERO_ARTWORK.length).padStart(2, '0')}
-          </span>
-          <button type="button" onClick={() => moveArtwork(1)} aria-label="Next artwork">
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5" /></svg>
-          </button>
-        </div>
       </div>
     </main>
   )
