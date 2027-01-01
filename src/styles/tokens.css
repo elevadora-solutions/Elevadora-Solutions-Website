@@ -1,0 +1,27 @@
+:root {
+  color-scheme: dark;
+
+  --color-background: #040605;
+  --color-surface: #0a0f0c;
+  --color-brand: #00ff0a;
+  --color-brand-deep: #06380c;
+  --color-text: #f4f7f5;
+  --color-muted: #98a39c;
+
+  --font-heading: 'Sora Variable', Sora, sans-serif;
+  --font-body: 'Manrope Variable', Manrope, sans-serif;
+
+  --glass-background: rgba(255, 255, 255, 0.04);
+  --glass-fallback: #101411;
+  --glass-border: 1px solid rgba(255, 255, 255, 0.1);
+  --glass-highlight: rgba(255, 255, 255, 0.1);
+  --glass-blur: blur(18px) saturate(140%);
+
+  --radius-pill: 999px;
+  --radius-panel: 24px;
+
+  --ease-expo-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 180ms;
+  --duration-standard: 420ms;
+  --duration-slow: 700ms;
+}

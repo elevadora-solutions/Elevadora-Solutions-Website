@@ -10,12 +10,14 @@
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",
-    "vite": "latest",
+    "@fontsource-variable/manrope": "latest",
+    "@fontsource-variable/sora": "latest",
+    "gsap": "latest",
     "react": "latest",
     "react-dom": "latest",
-    "tailwindcss": "^3.4.17",
-    "postcss": "latest",
-    "autoprefixer": "latest"
+    "react-router-dom": "latest",
+    "three": "latest",
+    "vite": "latest"
   },
   "devDependencies": {}
 }
