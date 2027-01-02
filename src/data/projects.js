@@ -15,7 +15,7 @@ export const PROJECTS = [
     name: 'Travel Agency Moderate Website',
     type: 'Travel Agency Website',
     screenshot: travelAgencyModerate,
-    imageFit: 'contain',
+    imageFit: 'cover',
     url: 'https://travel-agency-website-2-frontend.vercel.app/index.html',
   },
   {
