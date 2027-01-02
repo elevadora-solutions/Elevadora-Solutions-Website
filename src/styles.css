@@ -2236,6 +2236,19 @@ select {
   gap: 8px;
 }
 
+.work-project-count {
+  min-width: 48px;
+  color: var(--color-muted);
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.work-project-count::first-letter {
+  color: var(--color-text);
+}
+
 .work-arrow-btn {
   display: inline-flex;
   width: 44px;
