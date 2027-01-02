@@ -278,6 +278,9 @@ export default function WorkPage() {
           <div className="work-meta-actions">
             {total > 1 && (
               <div className="work-arrows">
+                <span className="work-project-count" aria-live="polite" aria-atomic="true">
+                  {String(activeIndex + 1).padStart(2, '0')} / {String(total).padStart(2, '0')}
+                </span>
                 <button
                   type="button"
                   className="work-arrow-btn"
