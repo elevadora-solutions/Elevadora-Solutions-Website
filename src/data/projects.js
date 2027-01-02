@@ -10,11 +10,11 @@ export const PROJECTS = [
     url: 'https://travel-agency-website-demo-wine.vercel.app/',
   },
   {
-    id: 'project-02',
-    name: 'Project 02',
-    type: 'Type pending',
+    id: 'travel-agency-moderate',
+    name: 'Travel Agency Moderate Website',
+    type: 'Travel Agency Website',
     screenshot: null,
-    url: null,
+    url: 'https://travel-agency-website-2-frontend.vercel.app/index.html',
   },
   {
     id: 'project-03',
