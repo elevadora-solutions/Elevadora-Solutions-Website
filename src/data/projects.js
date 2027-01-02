@@ -1,4 +1,5 @@
 import atelierVoyage from '../assets/projects/atelier-voyage.jpeg'
+import travelAgencyModerate from '../assets/projects/travel-agency-moderate.png'
 
 // Add your real projects here: name, type, screenshot (imported image or URL), and live url.
 export const PROJECTS = [
@@ -13,7 +14,7 @@ export const PROJECTS = [
     id: 'travel-agency-moderate',
     name: 'Travel Agency Moderate Website',
     type: 'Travel Agency Website',
-    screenshot: null,
+    screenshot: travelAgencyModerate,
     url: 'https://travel-agency-website-2-frontend.vercel.app/index.html',
   },
   {
