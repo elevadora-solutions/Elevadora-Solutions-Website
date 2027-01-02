@@ -2151,6 +2151,12 @@ select {
   object-position: top center;
 }
 
+.work-screenshot.is-contained {
+  object-fit: contain;
+  object-position: center;
+  background: #f7f8f9;
+}
+
 .work-empty-frame {
   position: relative;
   display: grid;

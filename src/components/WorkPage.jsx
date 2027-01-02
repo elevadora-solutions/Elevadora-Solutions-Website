@@ -239,7 +239,7 @@ export default function WorkPage() {
                     >
                       {project.screenshot ? (
                         <img
-                          className="work-screenshot"
+                          className={`work-screenshot${project.imageFit === 'contain' ? ' is-contained' : ''}`}
                           src={project.screenshot}
                           alt={`${project.name} screenshot`}
                           loading="lazy"
